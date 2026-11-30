@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -41,8 +40,14 @@
                 </td>
             </tr>
         @endforeach
-
     </table>
+
+    <p>Masuk sebagai {{ auth()->user()->name }}</p>
+
+    <form method="POST" action="{{ route('logout') }}">
+        @csrf
+        <button type="submit">Keluar</button>
+    </form>
 
 </body>
 </html>
